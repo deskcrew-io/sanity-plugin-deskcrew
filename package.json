@@ -22,11 +22,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/webmilmind1/sanity-plugin-deskcrew.git"
+    "url": "git+https://github.com/deskcrew-io/sanity-plugin-deskcrew.git"
   },
   "homepage": "https://deskcrew.io/integrations/sanity",
   "bugs": {
-    "url": "https://github.com/webmilmind1/sanity-plugin-deskcrew/issues",
+    "url": "https://github.com/deskcrew-io/sanity-plugin-deskcrew/issues",
     "email": "hello@deskcrew.io"
   },
   "author": "DeskCrew <hello@deskcrew.io> (https://deskcrew.io)",
